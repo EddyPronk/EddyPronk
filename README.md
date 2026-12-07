@@ -1,16 +1,21 @@
-## Hi there 👋
+# Eddy Pronk
 
-<!--
-**EddyPronk/EddyPronk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📁 [Projects](#projects) · 🛠️ [Working on](#working-on)
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | Description |
+| --- | --- |
+| [Podman Agent Sandbox](https://github.com/EddyPronk/podman-agent-sandbox) | Run Claude Code in a lightweight Podman sandbox. |
+| [Agent MITM Proxy](https://github.com/EddyPronk/agent-mitm-proxy) | Control which internet resources agents can access. |
+| [Podman Krun for Debian](https://github.com/EddyPronk/podman-krun-debian) | Package the lightweight krun microVM runtime for Debian. |
+| [Jellyfin Gapless Audio Sink](https://github.com/EddyPronk/jellyfin-gapless-audio-sink) | Play live albums in Jellyfin without pauses between tracks. |
+| [OpenShell](https://github.com/ai-openshell/openshell) | Run Claude Code with a Pro subscription in an OpenShell sandbox and access it remotely. |
+
+## Working on
+
+| Project | What I’m working on | Links |
+| --- | --- | --- |
+| Buildah | Fix file ownership during container builds. | [Issue #6503](https://github.com/podman-container-tools/buildah/issues/6503) · [Pull request #7272](https://github.com/podman-container-tools/buildah/pull/7272) |
+| Claude Code | Document a workaround for the `/sandbox` command on Ubuntu. | [Issue comment](https://github.com/anthropics/claude-code/issues/43454#issuecomment-6204547426) · [Workaround repo](https://github.com/EddyPronk/claude-code-bwrap-workaround) |
+| OpenShell | Fix handling of numeric user IDs. | [Issue comment](https://github.com/ai-openshell/openshell/issues/5034#issuecomment-7088055499) · [Fix branch comparison](https://github.com/ai-openshell/openshell/compare/main...EddyPronk:OpenShell:fix/5034-numeric-uid-user-name/EddyPronk) |
